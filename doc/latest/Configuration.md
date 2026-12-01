@@ -7,7 +7,7 @@ the minimal configuration required to use the plugin:
 
 ```groovy
 plugins {
-  id "org.docstr.gwt" version "2.2.11"
+  id "org.docstr.gwt" version "2.2.12"
 }
 
 gwt {
